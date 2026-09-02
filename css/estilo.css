@@ -201,6 +201,7 @@ header .menu .navegacao .idiomas img {
 
     font-size: 14px;
     font-weight: 300;
+ 
     line-height: 20px;
     color: #2d2d2d;
 
@@ -210,5 +211,162 @@ header .menu .navegacao .idiomas img {
 
     max-width: 100%;
 }
+
+.conecte-se {
+
+    background-color: #fff;
+    padding: 50px 0 50px 0;
+
+}
+
+.conecte-se .conteiner{
+
+    max-width: 1280px;
+    margin: 0 auto;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border-radius: 40px;
+    border: 1px solid #d9d9d9;
+    padding: 25px 35px;
+    margin: auto;
+
+}
+
+.conteiner:hover .botao{
+    cursor: pointer;
+    transform: scale(1.1);
+    animation: alternate;
+    box-shadow: 5px 5px 6px 0px #00000050;
+
+}
+
+.conteiner:hover .imagem img{
+    transform: scale(0.8);
+    animation: alternate;
+}
+
+.conecte-se .imagem{
+    width: 10%;
+    height: 10%;
+    overflow: hidden;
+    background: #fff;
+    align-items: left;
+    justify-content: left;
+    flex-shrink: 0;
+    
+}
+
+.conecte-se .imagem img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: all 0.4s;
+    gap: 30px;
+}
+
+.conecte-se .texto{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 30px;
+    color: #1f2124;
+}
+
+.conecte-se .texto h3 {
+    margin: 0;
+    font-size: 26px;
+    line-height: 1.2;
+    font-weight: 300;
+    color: #2d2d2d;
+    gap: 10px;
+}
+
+.conecte-se .botao {
+    background-color: #2ecf65;
+    color: white;
+    text-decoration: none;
+    border-radius: 14px;
+    padding: 13px 21px;
+    font-weight: 600;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+    flex-shrink: 0;
+    transition: all 0.4s;
+}
+
+/* SEÇÃO VÍDEOS */
+
+.post-videos {
+    background-color: #fff;
+    padding: 50px 0 50px 0;
+}
+
+.post-videos .conteiner {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.post-videos .videos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    padding: 0 20px;
+}
+
+.post-videos .video {
+    position: relative;
+    background-color: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+
+
+.post-videos .video img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    transition: all 0.4s ease;
+    border-color: #fff;
+    outline: solid 5px;
+}
+
+.post-videos .video:hover img {
+    transform: scale(1.05);
+}
+
+.post-videos .video h2 {
+    position: relative;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 24px;
+    color: #2d2d2d;
+    margin: 20px 15px 15px 15px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+}
+
+
+
+
+
 
 
